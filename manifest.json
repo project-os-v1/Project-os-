@@ -1,0 +1,12 @@
+{
+  "name": "Project OS",
+  "short_name": "POS",
+  "id": "com.projectos.app",
+  "description": "Personal daily routine, nutrition, training, and habit tracker.",
+  "start_url": "https://aayanaltaf934-droid.github.io/Project-os-v2/",
+  "scope": "/Project-os-v2/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050507",
+  "theme_color": "#050507"
+}
